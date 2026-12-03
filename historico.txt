@@ -93,3 +93,8 @@ Os registros de 19/11 e de 23/11 até 10:15 foram reconstruídos a partir das co
 27/11/2026 14:23 | BG BR | DECISÃO | Seção removida do site
 27/11/2026 14:25 | JN DE CC | TAREFA NOVA | Criar e configurar o overlay; configurar o rebid
 28/11/2026 23:04 | JN US CC | TAREFA NOVA | Inserir Discover e Gmail nas campanhas de geração de demanda com meta de compra (hoje compram só em display)
+03/12/2026 11:04 | GERAL | DECISÃO | Lista de tarefas zerada e refeita do zero (sai Roblox e as tarefas antigas da JN US CC e JN DE CC)
+03/12/2026 11:04 | JN US CC | TAREFA NOVA | R01: otimizar as campanhas de geração de demanda a nível de criativo; garantir a compra nos grupos e campanhas com mais ROAS até o fim do dia
+03/12/2026 11:04 | JN US CC | TAREFA NOVA | R03: acompanhar se as campanhas que pagam por conversão vão destravar
+03/12/2026 11:04 | JN US CC | TAREFA NOVA | R04: focar o gasto no que está com mais ROAS; subir campanhas de geração de demanda só para Gmail (demanda específica)
+03/12/2026 11:04 | JN DE CC | TAREFA NOVA | Acompanhar se as últimas otimizações reduzem o CPM (público mais barato); acompanhar a compra direto para a página de queda; otimizar o funil de compra, principalmente a pré-sell

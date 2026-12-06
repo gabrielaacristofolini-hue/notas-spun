@@ -1,19 +1,18 @@
 {
-  "atualizado": "03/12/2026 às 11:04",
+  "atualizado": "06/12/2026 às 12:55",
   "operacoes": [
     {
       "nome": "JN US CC",
       "tarefas": [
-        ["R01", [
-          "Otimizar as campanhas de geração de demanda a nível de criativo",
-          "Garantir a compra nos grupos e campanhas com mais ROAS até o fim do dia"
+        ["Meta da operação: R$ 20 mil de gasto com ROAS de -30%", [
+          "Os 30% são negativos"
         ]],
-        ["R03", [
-          "Acompanhar se as campanhas que pagam por conversão vão destravar"
+        ["R01", [
+          "Otimizar os criativos das campanhas de geração de demanda, principalmente pelo CTR (e também o CVR)",
+          "Nas campanhas que pagam por conversão, gastar mais nos grupos mais qualificados, de CPM maior"
         ]],
         ["R04", [
-          "Focar o gasto no que está com mais ROAS",
-          "Subir campanhas de geração de demanda só para Gmail (demanda específica)"
+          "Otimizar as campanhas que compram no Gmail"
         ]]
       ]
     },

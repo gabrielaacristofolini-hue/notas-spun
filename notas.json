@@ -1,12 +1,13 @@
 {
-  "atualizado": "21/12/2026 às 07:12",
+  "atualizado": "21/12/2026 às 07:13",
   "operacoes": [
     {
       "nome": "JN US CC",
       "tarefas": [
         "Todo dia: inserir novos criativos",
         ["R04", [
-          "Otimizar a conta",
+          "Otimizar as campanhas para reduzir o custo/conv",
+          "Todo dia: testar se já dá para subir os criativos HTML (o Google autorizou, mas pode demorar a liberar)",
           "Acompanhar a configuração da aba R04 na planilha"
         ]],
         "Configurar o envio das notificações de orçamento no chat correto, para a operação toda"

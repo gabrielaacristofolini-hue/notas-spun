@@ -110,3 +110,5 @@ Os registros de 19/11 e de 23/11 até 10:15 foram reconstruídos a partir das co
 21/12/2026 07:12 | JN DE CC | TAREFA NOVA | R01: estudar migrar campanhas ativas para CPA desejado; seguir otimizando canais para subir a taxa de conversão e controlar o custo/conv
 21/12/2026 07:12 | JN DE CC | PROBLEMA | N01: a configuração de conversão da MCC parece errada e não puxa conversão; conferir a dinâmica de conversão e acompanhar a aba N01 na planilha
 21/12/2026 07:12 | MG BR CC | TAREFA NOVA | Estudar migrar campanhas para CPA desejado; tirar as mais caras; reduzir custo/conv com exclusão de canais e CPA desejado; excluir canais pelas métricas de venda do anúncio Rewarded no Dash de monetização
+21/12/2026 07:13 | JN US CC | OBSERVAÇÃO | R04: solicitamos criativos HTML e o Google autorizou, mas pode levar um tempo até conseguir subir na prática
+21/12/2026 07:13 | JN US CC | TAREFA NOVA | R04: otimizar as campanhas para reduzir o custo/conv; testar todo dia se já dá para subir os criativos HTML

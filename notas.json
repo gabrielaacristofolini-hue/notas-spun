@@ -1,5 +1,5 @@
 {
-  "atualizado": "21/12/2026 às 07:09",
+  "atualizado": "21/12/2026 às 07:12",
   "operacoes": [
     {
       "nome": "JN US CC",
@@ -10,6 +10,31 @@
           "Acompanhar a configuração da aba R04 na planilha"
         ]],
         "Configurar o envio das notificações de orçamento no chat correto, para a operação toda"
+      ]
+    },
+    {
+      "nome": "JN DE CC",
+      "tarefas": [
+        "Meta da operação: atingir R$ 2.000 de gasto",
+        ["R01", [
+          "Estudar migrar campanhas ativas para CPA desejado",
+          "Seguir otimizando canais para subir a taxa de conversão e controlar o custo/conv"
+        ]],
+        ["N01", [
+          "Conferir a dinâmica de conversão: a configuração de conversão da MCC parece errada e não puxa conversão",
+          "Acompanhar a configuração da aba N01 na planilha"
+        ]]
+      ]
+    },
+    {
+      "nome": "MG BR CC",
+      "tarefas": [
+        "Estudar migrar algumas campanhas para CPA desejado",
+        "Tirar as campanhas mais caras",
+        "Reduzir o custo/conv com exclusão de canais e controle pelo CPA desejado",
+        ["Excluir canais com base nas métricas de venda do anúncio Rewarded", [
+          "Olhar o Dash de monetização"
+        ]]
       ]
     }
   ]

@@ -102,3 +102,4 @@ Os registros de 19/11 e de 23/11 até 10:15 foram reconstruídos a partir das co
 06/12/2026 12:55 | JN US CC | TAREFA NOVA | R01: otimizar criativos da geração de demanda, principalmente pelo CTR (e o CVR); nas campanhas que pagam por conversão, gastar mais nos grupos mais qualificados, de CPM maior
 06/12/2026 12:55 | JN US CC | DECISÃO | R03 pausada; saiu das tarefas
 06/12/2026 12:55 | JN US CC | TAREFA NOVA | R04: otimizar as campanhas que compram no Gmail (substitui focar o gasto no maior ROAS e subir campanhas só para Gmail)
+21/12/2026 07:05 | GERAL | DECISÃO | Lista de tarefas zerada para recomeçar

@@ -1,32 +1,4 @@
 {
-  "atualizado": "06/12/2026 às 12:55",
-  "operacoes": [
-    {
-      "nome": "JN US CC",
-      "tarefas": [
-        ["Meta da operação: R$ 20 mil de gasto com ROAS de -30%", [
-          "Os 30% são negativos"
-        ]],
-        ["R01", [
-          "Otimizar os criativos das campanhas de geração de demanda, principalmente pelo CTR (e também o CVR)",
-          "Nas campanhas que pagam por conversão, gastar mais nos grupos mais qualificados, de CPM maior"
-        ]],
-        ["R04", [
-          "Otimizar as campanhas que compram no Gmail"
-        ]]
-      ]
-    },
-    {
-      "nome": "JN DE CC",
-      "tarefas": [
-        ["Acompanhar se as últimas otimizações vão reduzir o CPM", [
-          "Trazer um público mais barato"
-        ]],
-        "Acompanhar o desempenho da compra direto para a página de queda",
-        ["Otimizar o funil de compra", [
-          "Principalmente a pré-sell"
-        ]]
-      ]
-    }
-  ]
+  "atualizado": "21/12/2026 às 07:05",
+  "operacoes": []
 }
